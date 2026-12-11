@@ -5,6 +5,7 @@ version: 1.0.0
 date-released: 2026-12-11
 license: MIT
 type: software
+programming-language: Python
 language: ru
 abstract: >-
   Учебная программная модель механизмов HomeRF/SWAP: суперкадр с маяком,
@@ -14,7 +15,7 @@ keywords: [HomeRF, SWAP, TDMA, CSMA/CA, FHSS, обучение, моделиро
 authors:
   - family-names: "Лоскутов"
     given-names: "Иван Андреевич"
-    # orcid: "https://orcid.org/0000-0002-8104-5758"
+    orcid: "https://orcid.org/0000-0002-8104-5758"
     affiliation: "ФГБОУ ВО МИРЭА – Российский технологический университет"
   - family-names: "Сидоренко"
     given-names: "Дмитрий Андреевич"
