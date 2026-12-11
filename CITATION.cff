@@ -12,11 +12,11 @@ abstract: >-
   backoff, частотный хоппинг по NWID и управление через Connection Point.
 keywords: [HomeRF, SWAP, TDMA, CSMA/CA, FHSS, обучение, моделирование]
 authors:
-  - family-names: "ЗАМЕНИТЕ"
-    given-names: "ИМЯ ОТЧЕСТВО"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
-    affiliation: "АНО ПОО «КЭПиИТ»"
+  - family-names: "Лоскутов"
+    given-names: "Иван Андреевич"
+    # orcid: "https://orcid.org/0000-0002-8104-5758"
+    affiliation: "ФГБОУ ВО МИРЭА – Российский технологический университет"
   - family-names: "Сидоренко"
     given-names: "Дмитрий Андреевич"
-    affiliation: "МИРЭА – Российский технологический университет"
+    affiliation: "ФГБОУ ВО МИРЭА – Российский технологический университет"
 repository-code: "https://github.com/ЗАМЕНИТЕ/homerf-sim"
