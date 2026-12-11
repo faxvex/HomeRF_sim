@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Если вы используете эту программную модель, пожалуйста, цитируйте ее."
+title: "Учебный HomeRF: программная модель протокола SWAP"
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+type: software
+language: ru
+abstract: >-
+  Учебная программная модель механизмов HomeRF/SWAP: суперкадр с маяком,
+  изохронный TDMA-период, асинхронный CSMA/CA-период с экспоненциальным
+  backoff, частотный хоппинг по NWID и управление через Connection Point.
+keywords: [HomeRF, SWAP, TDMA, CSMA/CA, FHSS, обучение, моделирование]
+authors:
+  - family-names: "ЗАМЕНИТЕ"
+    given-names: "ИМЯ ОТЧЕСТВО"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "АНО ПОО «КЭПиИТ»"
+  - family-names: "Сидоренко"
+    given-names: "Дмитрий Андреевич"
+    affiliation: "МИРЭА – Российский технологический университет"
+repository-code: "https://github.com/ЗАМЕНИТЕ/homerf-sim"
